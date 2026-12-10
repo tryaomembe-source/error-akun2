@@ -1,0 +1,6 @@
+# Python bytecode and caches — build noise, never part of the entry.
+__pycache__/
+*.pyc
+
+# Local scratch drafting notes stay out of the committed repo.
+notes.txt
